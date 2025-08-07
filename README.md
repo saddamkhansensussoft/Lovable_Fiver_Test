@@ -1,5 +1,3 @@
-Here's your summary in the same structured format you provided:
-
 ---
 
 ### 1. Duplicate Confirmation Email Issue
