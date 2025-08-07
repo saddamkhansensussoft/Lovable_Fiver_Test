@@ -1,4 +1,3 @@
----
 
 ### 1. Duplicate Confirmation Email Issue
 
